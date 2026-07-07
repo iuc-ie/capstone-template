@@ -1,0 +1,25 @@
+# --- Ham/gerçek veri ASLA commit edilmez ---
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.parquet
+data/*.db
+data/*.sqlite
+!data/.gitkeep
+!data/data_dictionary.md
+!data/sample_*.csv
+
+# Kimlik / gizli
+.env
+*.key
+credentials*
+secrets*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.pkl
+*.joblib
